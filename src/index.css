@@ -22,7 +22,6 @@
     overflow-x: hidden;
   }
 
-  /* Custom subtle scrollbar */
   ::-webkit-scrollbar {
     width: 8px;
   }
@@ -96,7 +95,6 @@
   }
 }
 
-/* Background grid and ambient lights */
 .bg-grid-pattern {
   background-size: 40px 40px;
   background-image: 

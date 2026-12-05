@@ -136,7 +136,7 @@ const Contact = () => {
 
         if (!response.ok) throw new Error('Backend endpoint returned an error');
       } else {
-        await new Promise((res) => setTimeout(res, 900));
+        throw new Error('Contact form is not configured');
       }
 
       setSubmitted(true);

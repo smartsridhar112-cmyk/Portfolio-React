@@ -24,7 +24,7 @@ const Resume = () => {
   const [previewModalOpen, setPreviewModalOpen] = useState(false);
   const resumeRef = useRef(null);
 
-  const resumePath = '/full%20stack%20resume%20-3.pdf';
+  const resumePath = '/Sridhar Resume.pdf';
 
   useEffect(() => {
     fetch(resumePath, { method: 'HEAD' })
